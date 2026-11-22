@@ -32,7 +32,7 @@ shippable projects with their one-line pitch, visuals status, and live URL; comm
   Acceptance: `data/projects.json` validates against a schema; every active PAI/burst project
   present. Effort: 0.5 day.
 - [ ] **M1.2 One-page visual portfolio** — reuse the existing Next.js app: project cards with
-  real screenshots/demo reels (ShipReel can supply videos), dark design per Sylva's taste;
+  real screenshots/demo reels (ShipReel can supply videos), dark design per the owner's taste (media-first, non-template);
   reuse-first: check popular-web-designs skill for a proven layout before inventing one.
   Acceptance: page deploys publicly, Lighthouse ≥90, every card has a visual. Effort: 2-3 days.
 

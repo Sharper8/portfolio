@@ -45,7 +45,7 @@ Machine/agent-facing files, all additive — nothing existing was rewritten:
 - `src/components/json-ld.tsx` — schema.org JSON-LD (`WebSite` + `ProfilePage`/`Person`),
   rendered from `src/app/layout.tsx`
 
-**Before first deploy**, set the canonical domain: `sitemap.xml` and `json-ld.tsx` currently
-use the placeholder `https://sylva.dev/` — replace with the real domain. Validate after
-deploy with `legibility validate <url> --jsonld-type WebSite` (growth-engine CLI).
+Canonical domain is set: `sitemap.xml` and `json-ld.tsx` use `https://devprocore.com/`
+(done in the OxY refresh). To re-validate after a deploy:
+`legibility validate <url> --jsonld-type WebSite` (growth-engine CLI).
 
