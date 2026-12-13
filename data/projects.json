@@ -1,0 +1,196 @@
+{
+  "projects": [
+    {
+      "id": "swapaws",
+      "name": "swapaws.app",
+      "pitch": "Full-stack P2P barter platform. NLP pipeline parsing unstructured buy/sell text into structured listings.",
+      "stack": ["react", "typescript", "postgresql", "nlp"],
+      "status": "live",
+      "url": "https://swapaws.app",
+      "visual": {
+        "type": "screenshot",
+        "src": "/projects/swapaws.webp",
+        "alt": "Screenshot of the swapaws.app landing page, a peer-to-peer barter platform",
+        "width": 1440,
+        "height": 1000,
+        "capture": "Captured from https://swapaws.app on 2026-12-13 at 1440x1000, converted to WebP"
+      }
+    },
+    {
+      "id": "shipreel",
+      "name": "ShipReel",
+      "pitch": "Turns shipped work into short build-in-public reels. Public product page live; reels to follow as an enhancement.",
+      "stack": ["typescript", "video", "automation"],
+      "status": "live",
+      "url": "https://shipreel.devprocore.com",
+      "visual": {
+        "type": "screenshot",
+        "src": "/projects/shipreel.webp",
+        "alt": "Screenshot of the ShipReel public landing page",
+        "width": 1440,
+        "height": 1000,
+        "capture": "Captured from https://shipreel.devprocore.com on 2026-12-13 at 1440x1000, converted to WebP"
+      }
+    },
+    {
+      "id": "omnimeal",
+      "name": "CHEFF — Omnimeal",
+      "pitch": "Meal-planning and cooking assistant, shipped as the CHEFF public app.",
+      "stack": ["typescript", "llm-ops", "docker"],
+      "status": "live",
+      "url": "https://cheff.devprocore.com",
+      "visual": {
+        "type": "screenshot",
+        "src": "/projects/cheff.webp",
+        "alt": "Screenshot of the CHEFF Omnimeal public app",
+        "width": 1440,
+        "height": 1000,
+        "capture": "Captured from https://cheff.devprocore.com on 2026-12-13 at 1440x1000, converted to WebP"
+      }
+    },
+    {
+      "id": "hydro-viz",
+      "name": "hydro-viz",
+      "pitch": "Hydrology data visualisation, publicly hosted.",
+      "stack": ["typescript", "dataviz", "docker"],
+      "status": "live",
+      "url": "https://hydro.devprocore.com",
+      "visual": {
+        "type": "screenshot",
+        "src": "/projects/hydro-viz.webp",
+        "alt": "Screenshot of the hydro-viz public data visualisation app",
+        "width": 1440,
+        "height": 1000,
+        "capture": "Captured from https://hydro.devprocore.com on 2026-12-13 at 1440x1000, converted to WebP"
+      }
+    },
+    {
+      "id": "alpha-finder",
+      "name": "Alpha Finder",
+      "pitch": "Automated tech-watch pipeline: source adapters, dedup, scoring and digests — surfacing signal before it trends.",
+      "stack": ["python", "scraping", "llm-ops", "docker"],
+      "status": "live",
+      "url": "https://alpha.devprocore.com",
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for Alpha Finder",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Public app is behind Cloudflare Access; no public capture possible"
+      }
+    },
+    {
+      "id": "pai",
+      "name": "PAI — personal AI infrastructure",
+      "pitch": "Self-hosted agent runtime with persistent entity memory, kanban orchestration and semantic vault search. My daily driver.",
+      "stack": ["python", "llm-ops", "sqlite", "self-hosted"],
+      "status": "active",
+      "url": "https://github.com/Sharper8",
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for PAI",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Public case-study visual pending"
+      }
+    },
+    {
+      "id": "mission-control",
+      "name": "Mission Control",
+      "pitch": "Operations dashboard for the agent fleet: kanban, runs and health in one place.",
+      "stack": ["typescript", "llm-ops", "docker"],
+      "status": "active",
+      "url": "https://mc.devprocore.com",
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for Mission Control",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Private operations UI behind Cloudflare Access"
+      }
+    },
+    {
+      "id": "omninote",
+      "name": "Omninote",
+      "pitch": "Note-taking project in development.",
+      "stack": ["typescript", "notes"],
+      "status": "in-development",
+      "url": null,
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for Omninote",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Public demo and visual pending"
+      }
+    },
+    {
+      "id": "growth-engine",
+      "name": "growth-engine — agent SaaS",
+      "pitch": "Agent-driven growth SaaS, built in public.",
+      "stack": ["python", "llm-ops", "saas"],
+      "status": "building-in-public",
+      "url": null,
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for growth-engine",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Building-in-public visual pending"
+      }
+    },
+    {
+      "id": "homelab-siem",
+      "name": "homelab & SIEM/XDR",
+      "pitch": "Docker-first homelab: Wazuh SIEM/XDR, Netbird mesh VPN, Nextcloud, Vaultwarden — everything as code.",
+      "stack": ["linux", "wazuh", "docker", "networking"],
+      "status": "active",
+      "url": "https://github.com/Sharper8",
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for homelab and SIEM/XDR",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Sanitized topology visual pending"
+      }
+    },
+    {
+      "id": "ml-threat-detection",
+      "name": "ML threat detection",
+      "pitch": "Network-traffic threat detection with scikit-learn — 98% accuracy on benchmark datasets.",
+      "stack": ["python", "scikit-learn", "security"],
+      "status": "archived",
+      "url": "https://github.com/Sharper8",
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for ML threat detection",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Benchmark/confusion-matrix visual pending"
+      }
+    },
+    {
+      "id": "prims-mst-cipher",
+      "name": "cryptography — Prim's MST cipher",
+      "pitch": "Symmetric encryption scheme built on graph theory and Prim's spanning-tree algorithm.",
+      "stack": ["cryptography", "algorithms", "c/c++"],
+      "status": "archived",
+      "url": "https://github.com/Sharper8",
+      "visual": {
+        "type": "placeholder",
+        "src": "/projects/placeholder.svg",
+        "alt": "Visual pending placeholder for Prim's MST cipher",
+        "width": 1440,
+        "height": 1000,
+        "reason": "Algorithm diagram pending"
+      }
+    }
+  ]
+}

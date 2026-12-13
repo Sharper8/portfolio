@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Portfolio projects",
+  "type": "object",
+  "required": ["projects"],
+  "additionalProperties": false,
+  "properties": {
+    "projects": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/definitions/project" }
+    }
+  },
+  "definitions": {
+    "project": {
+      "type": "object",
+      "required": ["id", "name", "pitch", "stack", "status", "url", "visual"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "name": { "type": "string", "minLength": 1 },
+        "pitch": { "type": "string", "minLength": 1 },
+        "stack": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+        "status": { "enum": ["live", "active", "in-development", "building-in-public", "archived"] },
+        "url": { "type": ["string", "null"], "pattern": "^https://" },
+        "visual": {
+          "type": "object",
+          "required": ["type", "src", "alt", "width", "height"],
+          "additionalProperties": false,
+          "properties": {
+            "type": { "enum": ["screenshot", "placeholder"] },
+            "src": { "type": "string", "pattern": "^/projects/[A-Za-z0-9._-]+$" },
+            "alt": { "type": "string", "minLength": 1 },
+            "width": { "type": "integer", "minimum": 1 },
+            "height": { "type": "integer", "minimum": 1 },
+            "capture": { "type": "string", "minLength": 1 },
+            "reason": { "type": "string", "minLength": 1 }
+          }
+        }
+      }
+    }
+  }
+}
