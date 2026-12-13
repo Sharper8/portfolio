@@ -7,7 +7,7 @@ const STATUS_LABEL: Record<string, string> = {
   active: "active",
   "in-development": "in development",
   "building-in-public": "building in public",
-  archived: "archived",
+  completed: "completed",
 };
 
 function Card({ p, index }: { p: Project; index: number }) {

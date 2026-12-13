@@ -9,7 +9,7 @@ export const EXPECTED_IDS = [
   "mission-control", "omninote", "growth-engine", "homelab-siem",
   "ml-threat-detection", "prims-mst-cipher",
 ];
-const STATUSES = ["live", "active", "in-development", "building-in-public", "archived"];
+const STATUSES = ["live", "active", "in-development", "building-in-public", "completed"];
 const str = (v) => typeof v === "string" && v.trim().length > 0;
 
 export function validate(data, publicDir = join(root, "public")) {

@@ -4,7 +4,12 @@
       "id": "swapaws",
       "name": "swapaws.app",
       "pitch": "Full-stack P2P barter platform. NLP pipeline parsing unstructured buy/sell text into structured listings.",
-      "stack": ["react", "typescript", "postgresql", "nlp"],
+      "stack": [
+        "react",
+        "typescript",
+        "postgresql",
+        "nlp"
+      ],
       "status": "live",
       "url": "https://swapaws.app",
       "visual": {
@@ -19,8 +24,13 @@
     {
       "id": "shipreel",
       "name": "ShipReel",
-      "pitch": "Turns shipped work into short build-in-public reels. Public product page live; reels to follow as an enhancement.",
-      "stack": ["typescript", "video", "automation"],
+      "pitch": "Records before/after demo reels for every pull request, with a feed to watch, merge, request changes, or skip.",
+      "stack": [
+        "python",
+        "fastapi",
+        "video",
+        "automation"
+      ],
       "status": "live",
       "url": "https://shipreel.devprocore.com",
       "visual": {
@@ -36,7 +46,11 @@
       "id": "omnimeal",
       "name": "CHEFF — Omnimeal",
       "pitch": "Meal-planning and cooking assistant, shipped as the CHEFF public app.",
-      "stack": ["typescript", "llm-ops", "docker"],
+      "stack": [
+        "typescript",
+        "llm-ops",
+        "docker"
+      ],
       "status": "live",
       "url": "https://cheff.devprocore.com",
       "visual": {
@@ -51,8 +65,12 @@
     {
       "id": "hydro-viz",
       "name": "hydro-viz",
-      "pitch": "Hydrology data visualisation, publicly hosted.",
-      "stack": ["typescript", "dataviz", "docker"],
+      "pitch": "Interactive map of French watersheds, starting with the Jura–Northern Prealps hydroecoregion using BD TOPAGE/Sandre data.",
+      "stack": [
+        "typescript",
+        "dataviz",
+        "docker"
+      ],
       "status": "live",
       "url": "https://hydro.devprocore.com",
       "visual": {
@@ -68,7 +86,12 @@
       "id": "alpha-finder",
       "name": "Alpha Finder",
       "pitch": "Automated tech-watch pipeline: source adapters, dedup, scoring and digests — surfacing signal before it trends.",
-      "stack": ["python", "scraping", "llm-ops", "docker"],
+      "stack": [
+        "python",
+        "scraping",
+        "llm-ops",
+        "docker"
+      ],
       "status": "live",
       "url": "https://alpha.devprocore.com",
       "visual": {
@@ -84,7 +107,12 @@
       "id": "pai",
       "name": "PAI — personal AI infrastructure",
       "pitch": "Self-hosted agent runtime with persistent entity memory, kanban orchestration and semantic vault search. My daily driver.",
-      "stack": ["python", "llm-ops", "sqlite", "self-hosted"],
+      "stack": [
+        "python",
+        "llm-ops",
+        "sqlite",
+        "self-hosted"
+      ],
       "status": "active",
       "url": "https://github.com/Sharper8",
       "visual": {
@@ -100,7 +128,11 @@
       "id": "mission-control",
       "name": "Mission Control",
       "pitch": "Operations dashboard for the agent fleet: kanban, runs and health in one place.",
-      "stack": ["typescript", "llm-ops", "docker"],
+      "stack": [
+        "python",
+        "streamlit",
+        "observability"
+      ],
       "status": "active",
       "url": "https://mc.devprocore.com",
       "visual": {
@@ -115,9 +147,13 @@
     {
       "id": "omninote",
       "name": "Omninote",
-      "pitch": "Note-taking project in development.",
-      "stack": ["typescript", "notes"],
-      "status": "in-development",
+      "pitch": "Content-triage pipeline that captures, enriches, and routes notes into actionable knowledge.",
+      "stack": [
+        "python",
+        "llm-ops",
+        "content-triage"
+      ],
+      "status": "active",
       "url": null,
       "visual": {
         "type": "placeholder",
@@ -132,7 +168,11 @@
       "id": "growth-engine",
       "name": "growth-engine — agent SaaS",
       "pitch": "Agent-driven growth SaaS, built in public.",
-      "stack": ["python", "llm-ops", "saas"],
+      "stack": [
+        "python",
+        "llm-ops",
+        "saas"
+      ],
       "status": "building-in-public",
       "url": null,
       "visual": {
@@ -148,7 +188,12 @@
       "id": "homelab-siem",
       "name": "homelab & SIEM/XDR",
       "pitch": "Docker-first homelab: Wazuh SIEM/XDR, Netbird mesh VPN, Nextcloud, Vaultwarden — everything as code.",
-      "stack": ["linux", "wazuh", "docker", "networking"],
+      "stack": [
+        "linux",
+        "wazuh",
+        "docker",
+        "networking"
+      ],
       "status": "active",
       "url": "https://github.com/Sharper8",
       "visual": {
@@ -164,8 +209,12 @@
       "id": "ml-threat-detection",
       "name": "ML threat detection",
       "pitch": "Network-traffic threat detection with scikit-learn — 98% accuracy on benchmark datasets.",
-      "stack": ["python", "scikit-learn", "security"],
-      "status": "archived",
+      "stack": [
+        "python",
+        "scikit-learn",
+        "security"
+      ],
+      "status": "completed",
       "url": "https://github.com/Sharper8",
       "visual": {
         "type": "placeholder",
@@ -180,8 +229,12 @@
       "id": "prims-mst-cipher",
       "name": "cryptography — Prim's MST cipher",
       "pitch": "Symmetric encryption scheme built on graph theory and Prim's spanning-tree algorithm.",
-      "stack": ["cryptography", "algorithms", "c/c++"],
-      "status": "archived",
+      "stack": [
+        "cryptography",
+        "algorithms",
+        "c/c++"
+      ],
+      "status": "completed",
       "url": "https://github.com/Sharper8",
       "visual": {
         "type": "placeholder",
