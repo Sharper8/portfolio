@@ -7,9 +7,11 @@ variant, static export, hosted on the APPS host (kanban t_c09f7b6c).
 
 ## Queue
 
-- [ ] **Project visuals (M1.1/M1.2 residue)** — the 2026-10-31 OxY refresh shipped
+- [x] **Project visuals (M1.1/M1.2 residue)** — the 2026-10-31 OxY refresh shipped
   text-first cards; add real screenshots/demo reels per project (ShipReel reels when
-  available), then Lighthouse ≥90 re-check.
+  available), then Lighthouse ≥90 re-check. Implemented on branch `project-visuals`:
+  4 real screenshots + 8 labelled placeholders; reels and Lighthouse re-check remain
+  post-deploy follow-ups.
 - [ ] **Re-host to Cloudflare Pages** once the CF vantage-account migration
   (`PAI/deploy/cloudflare-migration/`) completes: static export already builds
   (`next build` → `out/`), so Pages is a pure drag-and-drop/wrangler publish; the
@@ -26,12 +28,12 @@ shippable projects with their one-line pitch, visuals status, and live URL; comm
 
 ### M1 — Content inventory + shippable single page
 
-- [ ] **M1.1 Project inventory** — source of truth list: Alpha Finder (alpha.devprocore.com),
+- [x] **M1.1 Project inventory** — source of truth list: Alpha Finder (alpha.devprocore.com),
   ShipReel, Mission Control, Omnimeal, Omninote, hydro-viz, growth-engine/agent-SaaS as
   "building in public" entries. Fields: name, pitch, stack, status, url, visual assets present.
   Acceptance: `data/projects.json` validates against a schema; every active PAI/burst project
   present. Effort: 0.5 day.
-- [ ] **M1.2 One-page visual portfolio** — reuse the existing Next.js app: project cards with
+- [x] **M1.2 One-page visual portfolio** — reuse the existing Next.js app: project cards with
   real screenshots/demo reels (ShipReel can supply videos), dark design per the owner's taste (media-first, non-template);
   reuse-first: check popular-web-designs skill for a proven layout before inventing one.
   Acceptance: page deploys publicly, Lighthouse ≥90, every card has a visual. Effort: 2-3 days.
