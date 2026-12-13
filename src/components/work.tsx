@@ -68,7 +68,7 @@ function Card({ p, index }: { p: Project; index: number }) {
 export function Work() {
   return (
     <section className="sect" id="work">
-      <div className="sec-title">selected work</div>
+      <h2 className="sec-title">selected work</h2>
       <div className="proj-grid">
         {data.projects.map((p, i) => (
           <Card key={p.id} p={p} index={i} />

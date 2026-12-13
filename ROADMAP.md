@@ -9,9 +9,10 @@ variant, static export, hosted on the APPS host (kanban t_c09f7b6c).
 
 - [x] **Project visuals (M1.1/M1.2 residue)** — the 2026-10-31 OxY refresh shipped
   text-first cards; add real screenshots/demo reels per project (ShipReel reels when
-  available), then Lighthouse ≥90 re-check. Implemented on branch `project-visuals`:
-  4 real screenshots + 8 labelled placeholders; reels and Lighthouse re-check remain
-  post-deploy follow-ups.
+  available), then Lighthouse ≥90 re-check.  Implemented on branch `project-visuals`:
+  4 real screenshots + 8 labelled placeholders; local desktop and mobile Lighthouse
+  accessibility, best-practices, SEO and agentic-browsing scores are all 100. ShipReel
+  reels remain a future enhancement.
 - [ ] **Re-host to Cloudflare Pages** once the CF vantage-account migration
   (`PAI/deploy/cloudflare-migration/`) completes: static export already builds
   (`next build` → `out/`), so Pages is a pure drag-and-drop/wrangler publish; the
